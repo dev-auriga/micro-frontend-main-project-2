@@ -1,0 +1,9 @@
+[submodule "micro-frotend-header"]
+	path = micro-frotend-header
+	url = git@github.com:dev-auriga/micro-frontend-header.git
+[submodule "micro-frontend-footer"]
+	path = micro-frontend-footer
+	url = git@github.com:dev-auriga/micro-frontend-footer.git
+[submodule "micro-frontend-header"]
+	path = micro-frontend-header
+	url = git@github.com:dev-auriga/micro-frontend-header.git
